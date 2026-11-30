@@ -1,0 +1,19 @@
+--- previous
++++ current
+@@ -255,0 +256,5 @@
++Claude for Google Workspace (beta)
++No
++Yes
++Yes
++Yes
+@@ -576 +581 @@
+-US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.
++US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.
+@@ -663,0 +669,4 @@
++Yes
++Yes
++Yes
++Claude for Google Workspace (beta)
+@@ -1250 +1259 @@
+-is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or
++is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or

@@ -1,0 +1,1581 @@
+--- previous
++++ current
+@@ -1,20 +1,5 @@
+-Cursor · Pricing
+-Skip to content
+-Cursor
+-Models
+-↓
+-Grok
+-Evals
+-Product
+-↓
+-Agents
+-Cloud
+-Grok Bot
+-↗
+-Mobile
+-Automations
+-CLI
+-Marketplace
+-↗
+-Review
+-Enterprise
++Pricing | Grok
++Products
++Business
++Developer
++Resources
+@@ -22,17 +7,5 @@
+-Resources
+-↓
+-Changelog
+-Blog
+-Docs
+-Community
+-Help
+-↗
+-Workshops
+-Forum
+-↗
+-Careers
+-Models
+-→
+-Product
+-→
+-Enterprise
++Contact Sales
++Try Grok
++Try Grok
++Grok
++Plans and pricing
+@@ -40,8 +13,5 @@
+-Resources
+-→
+-Sign in
+-Contact
+-Contact sales
+-Download
+-Pricing
+-Individual
++One subscription. Access to everything.
++Grok Chat, Grok Build, Grok Bot and your X benefits on one plan.
++Try Grok for free
++Contact Sales
++Personal
+@@ -49,2 +19,19 @@
+-Free
+-$0
++API
++Free
++$
++0
++Plus
++$
++8
++Premium
++$
++30
++Super
++$
++100
++Ultra
++$
++200
++Free
++$
++0
+@@ -53 +39,0 @@
+-Get started with:
+@@ -56,2 +42 @@
+-AI Features
+-Limited agent requests
++AI features
+@@ -59,2 +44,2 @@
+-Features
+-✓
++Limited Grok Build agent requests
++X features
+@@ -63 +48,2 @@
+-$8
++$
++8
+@@ -66 +52 @@
+-Our introductory plan:
++Everything in Free, and:
+@@ -69,3 +55,3 @@
+-AI Features
+-Cursor
+-Grok Chat, Voice, Imagine, and Build
++AI features
++Grok Chat
++Grok Build
+@@ -73,2 +59 @@
+-Features
+-✓
++X features
+@@ -76 +60,0 @@
+-✓
+@@ -78 +61,0 @@
+-✓
+@@ -80 +62,0 @@
+-✓
+@@ -82 +63,0 @@
+-*Only Grok models are available on this plan
+@@ -84,2 +65,2 @@
+-Most popular
+-$30
++$
++30
+@@ -91,2 +72,2 @@
+-AI Features
+-✓
++AI features
++Grok Bot
+@@ -93,0 +75,3 @@
++Make stunning AI images & videos
++Code & app hosting
++AI code review
+@@ -95,9 +79,2 @@
+-Code hosting & AI code reviews
+-Third-party models at API list price
+-Grok Bot
+-Faster Chat responses
+-Make stunning AI images & videos
+-Features
+-✓
+-Ad-free scrolling on most surfaces
+-✓
++X features
++Fewer ads on most surfaces
+@@ -105 +81,0 @@
+-✓
+@@ -107,3 +83,5 @@
+-*3rd party models are available in Cursor, billed separately by usage
+-Super
+-$100
++Third-party models in Grok Build are billed separately
++Most popular
++Super
++$
++100
+@@ -115,4 +93,7 @@
+-AI Features
+-✓
+-Priority model access at peak times
+-*3rd party models are available in Cursor, billed separately by usage
++AI features
++Higher usage limits
++Early access to new features
++Faster responses at peak times
++X features
++Reduced ads on most surfaces
++Third-party models in Grok Build are billed separately
+@@ -120 +101,2 @@
+-$200
++$
++200
+@@ -126,5 +108,9 @@
+-AI Features
+-✓
+-Earliest access to all products & models
+-*3rd party models are available in Cursor, billed separately by usage
+-Prices shown do not include applicable taxes or fees (e.g. VAT). Third Party model usage in Cursor is not included in the monthly prices shown and must be purchased separately. View
++AI features
++Highest usage limits
++Earliest access to new features
++Priority access at peak times
++A team of experts for the hardest questions
++X features
++Ad-free scrolling on most surfaces
++Third-party models in Grok Build are billed separately
++Prices shown do not include applicable taxes or fees (e.g. VAT). View
+@@ -135,2 +121,5 @@
+-Compare features across plans
+-Feature
++Compare
++Compare features across plans.
++Personal
++Teams
++Features
+@@ -144,0 +134,4 @@
++Free
++Plus
++Premium
++Super
+@@ -152,0 +146,4 @@
++Free
++Plus
++Super
++Ultra
+@@ -157,7 +153,0 @@
+-Teams
+-$30
+-+/user/month
+-Get Teams
+-Enterprise
+-Custom
+-Contact Sales
+@@ -170,3 +160,26 @@
+-4-50x Plus
+-Pooled
+-Cursor
++Grok
++Chat
++Limited
++Included
++Included
++Included
++Included
++Image generation
++Limited
++Included
++Included
++Included
++Included
++Video generation
++Not included
++Not included
++Included
++Included
++Included
++Grok API access
++Not included
++Included
++Included
++Included
++Included
++Grok Build
+@@ -174,7 +187,5 @@
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
++Limited
++Included
++Included
++Included
++Included
+@@ -182,7 +193,5 @@
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
++Not included
++Not included
++Included
++Included
++Included
+@@ -190,64 +199,59 @@
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-AI code reviews via Bugbot
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Third-party models at API list price
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Team marketplace for internal rules, skills, and plugins
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Grok
+-Chat
+-Limited
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Image generation (Imagine)
+-Limited
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Video generation
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Grok API access
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
++Not included
++Not included
++Included
++Included
++Included
++Show all 36 rows
++Enterprise
++Need a custom plan?
++Talk to our sales team about custom rate limits, dedicated infrastructure, SSO, compliance requirements, and volume pricing for your organization.
++Contact Sales
++Custom rate limits
++Tailored throughput for your workload.
++Dedicated support
++Named account team and onboarding.
++SSO & SCIM
++Bring your identity provider.
++Data residency
++Control where your data lives.
++Volume pricing
++Discounts at scale.
++FAQ
++Frequently asked questions.
++Help center
++Help center
++What is the right plan for me?
++What are my payment options?
++How do usage limits work?
++Is the Grok API included in my plan?
++What models are supported?
++Are prices inclusive of taxes?
++Can I purchase from a reseller or third party?
++Start free, right here.
++Auto
++Try Grok for free
++Contact Sales
++Manage your subscription
++Help center
++Building with Grok?
++The Grok models, priced by usage.
++API pricing
++Docs
++Grok
++Chat, search, reason, and create — in one place. Free to try on the web, iOS and Android.
++Grok
++is on
++Web
++,
++iOS
++,
++Android
++and
++in
++X
++.
++Try Grok
++Get the app
++Products
++Grok
++Grok Bot
+@@ -255,366 +259,15 @@
+-Limited
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Grok Bot
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Team management
+-Centralized billing and administration
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Usage analytics
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Team-wide privacy settings
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Custom Chat data retention
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-SAML/OIDC SSO
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Mix and match seat types
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Invoice/PO billing
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-SCIM seat management
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Granular spend controls
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Group-level settings and spend limits
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Auto-run, browser, and network controls
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Repository, model, and MCP access controls
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Audit logs and service accounts
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Access, network, and audit controls for Grok Bot
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Additional benefits
+-Priority model access at peak times
+-—
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-Earliest access to all products & models
+-—
+-—
+-—
+-—
+-✓
+-By seat tier
+-✓
+-Priority support
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-X
+-Post, reply, and follow
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Premium checkmark
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-𝕏 Money APY
+-6.00% with Direct Deposit
+-6.00% with Direct Deposit
+-6.00%
+-6.00%
+-6.00%
+-By seat tier
+-By seat tier
+-𝕏 Money cashback
+-3% with Direct Deposit
+-3%
+-3%
+-3%
+-3%
+-By seat tier
+-By seat tier
+-Ad-free scrolling
+-—
+-Some surfaces
+-Most surfaces
+-Most surfaces
+-Most surfaces
+-Most surfaces
+-Most surfaces
+-Get paid to post
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Edit posts
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Customize your experience
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Create longer posts
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Write Articles
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Media Studio
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Advanced Analytics
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Bookmark folders
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Offline videos
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Background video playback
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Create communities
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Download videos
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Highlights tab
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Creator Subscriptions
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Reply boost
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Radar Search
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Questions & Answers
+-What is the right plan for me?
+-↓
+-↑
+-We recommend Premium for new AI users, Super for daily agent users, and Ultra for power users. Plus is recommended for social creators with limited AI usage. The Teams plan is recommended for professionals collaborating with others, and larger organizations that need invoicing, pooled usage, or advanced security should choose Enterprise.
+-What are my payment options?
+-↓
+-↑
+-Self-serve plans support all major credit and debit cards. For invoice-based billing and wire transfers, please
+-contact us
+-to discuss the Enterprise plan.
+-How do usage limits work?
+-↓
+-↑
+-Every tier includes a pool of AI usage shared across Cursor and Grok. Within Grok, the pool covers Chat, Imagine, Voice, and Bot. Higher tiers include larger pools, and usage costs vary by product. Your allowance refreshes weekly, so one heavy day never wipes out your whole month.
+-If you reach your included usage, you can keep going with top-offs, or wait for your allowance to refresh. You'll always see your remaining usage in settings. See
+-our docs
+-for more details.
+-Is the Grok API included in my plan?
+-↓
+-↑
+-Paid plans include Grok API access. API usage is billed separately at standard model rates and doesn't draw from your plan's usage pool. See
+-model pricing
+-.
+-What models are supported?
+-↓
+-↑
+-Plus includes Grok models only. Premium and above include generous usage of Grok models but do not include an allowance for third-party models. Third-party models remain available in Cursor at API list price. You pay for exactly what you use, and you can set spending caps to manage costs.
+-Are prices inclusive of taxes?
+-↓
+-↑
+-All prices are exclusive of any applicable taxes. See our
+-Subscription Terms
+-for more information.
+-How can I see and manage Cursor's usage in my organization?
+-↓
+-↑
+-Admins can access usage information and key metrics through the
+-Admin Dashboard
+-.
+-How does Cursor use my data?
+-↓
+-↑
+-Privacy mode can be enabled in settings or by a team admin. When it is enabled, we guarantee that code data is not used for training by us or our model providers. You can learn more on our
++Grok Voice
++Grokipedia
++Model
++Marketplace
++Explore
++Download
++Pricing
++Business
++Overview
++Startups
++Support
++Sales
++Marketing
++Finance
++Legal
+@@ -622,9 +274,0 @@
+-page.
+-Can I buy Cursor from a reseller or third party?
+-↓
+-↑
+-No. Subscriptions are only sold directly through X Subscription Corp. We do not authorize any resellers or third-party sellers. Subscriptions purchased from any other source are unauthorized and may be fraudulent, insecure, or obtained through abuse of our systems. These accounts may be suspended or terminated at any time. To protect your access and security, purchase the X Subscription only through our official website.
+-Get started with Cursor.
+-Download
+-⤓
+-Contact Sales
+@@ -632,12 +276,5 @@
+-Agents
+-Teams
+-Enterprise
+-Pricing
+-Code Review
+-CLI
+-Cloud Agents
+-Composer
+-Marketplace
+-↗
+-Resources
+-Download
++Contact Sales
++Developers
++API overview
++Chat API
++Voice API
+@@ -646,9 +283,10 @@
+-Learn
+-↗
+-Forum
+-↗
+-Help
+-↗
+-Workshops
+-Status
+-↗
++Console
++Resources
++News
++Release notes
++Help center
++Content Hub
++Bot guides
++Customer stories
++Customers
++Safety
+@@ -656,25 +294,3 @@
+-Careers
+-Blog
+-Community
+-Students
+-Brand
+-Future
+-Anysphere
+-↗
+-Legal
+-Terms of Service
+-Acceptable Use Policy
+-Grok Bot Terms
+-SpaceXSI Subscription Terms
+-↗
+-Privacy Policy
+-Cookie Policy
+-Data Use
+-Security
+-Connect
+-X
+-↗
+-LinkedIn
+-↗
+-YouTube
+-↗
++About
++Colossus
++Contact
+@@ -683,715 +299,8 @@
+-Anysphere, Inc.
+-🛡
+-SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified
+-🌐
+-English
+-↓
+-English
+-✓
+-简体中文
+-日本語
+-繁體中文
+-Español
+-Français
+-Português
+-한국어
+-Deutsch
+-हिन्दी
+-Skip to content
+-Cursor
+-Models
+-↓
+-Grok
+-Evals
+-Product
+-↓
+-Agents
+-Cloud
+-Grok Bot
+-↗
+-Mobile
+-Automations
+-CLI
+-Marketplace
+-↗
+-Review
+-Enterprise
+-Pricing
+-Resources
+-↓
+-Changelog
+-Blog
+-Docs
+-Community
+-Help
+-↗
+-Workshops
+-Forum
+-↗
+-Careers
+-Models
+-→
+-Product
+-→
+-Enterprise
+-Pricing
+-Resources
+-→
+-Sign in
+-Contact
+-Contact sales
+-Download
+-Pricing
+-Individual
+-Teams
+-Free
+-$0
+-/month
+-Get started
+-Get started with:
+-Limited
+-AI usage
+-AI Features
+-Limited agent requests
+-Limited Chat requests
+-Features
+-✓
+-Post, reply, and follow
+-Plus
+-$8
+-/month
+-Get Plus
+-Our introductory plan:
+-Shared
+-AI usage pool
+-AI Features
+-Cursor
+-Grok Chat, Voice, Imagine, and Build
+-Grok API access
+-Features
+-✓
+-Premium checkmark
+-✓
+-Less timeline ads
+-✓
+-Enhanced creator tools
+-✓
+-Advanced Analytics
+-*Only Grok models are available on this plan
+-Premium
+-Most popular
+-$30
+-/month
+-Get Premium
+-Everything in Plus, and:
+-4x
+-more usage compared to Plus
+-AI Features
+-✓
+-Latest Grok models
+-Cloud agents & automations
+-Code hosting & AI code reviews
+-Third-party models at API list price
+-Grok Bot
+-Faster Chat responses
+-Make stunning AI images & videos
+-Features
+-✓
+-Ad-free scrolling on most surfaces
+-✓
+-Preferred @handle
+-✓
+-Higher reply boost
+-*3rd party models are available in Cursor, billed separately by usage
+-Super
+-$100
+-/month
+-Get Super
+-Everything in Premium, and:
+-15x
+-more usage compared to Plus
+-AI Features
+-✓
+-Priority model access at peak times
+-*3rd party models are available in Cursor, billed separately by usage
+-Ultra
+-$200
+-/month
+-Get Ultra
+-Everything in Super, and:
+-50x
+-more usage compared to Plus
+-AI Features
+-✓
+-Earliest access to all products & models
+-*3rd party models are available in Cursor, billed separately by usage
+-Prices shown do not include applicable taxes or fees (e.g. VAT). Third Party model usage in Cursor is not included in the monthly prices shown and must be purchased separately. View
+-usage charges
+-.
+-Cancel anytime
+-, at least 24 hours prior to renewal to avoid additional charges. Prices subject to change.
+-Compare features across plans
+-Feature
+-Free
+-$0
+-/month
+-Get started
+-Plus
+-$8
+-/month
+-Get Plus
+-Premium
+-$30
+-/month
+-Get Premium
+-Super
+-$100
+-/month
+-Get Super
+-Ultra
+-$200
+-/month
+-Get Ultra
+-Teams
+-$30
+-+/user/month
+-Get Teams
+-Enterprise
+-Custom
+-Contact Sales
+-Usage
+-Limited
+-Basic
+-4x Plus
+-15x Plus
+-50x Plus
+-4-50x Plus
+-Pooled
+-Cursor
+-Agent
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Cloud agents & automations
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Code hosting via Origin
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-AI code reviews via Bugbot
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Third-party models at API list price
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Team marketplace for internal rules, skills, and plugins
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Grok
+-Chat
+-Limited
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Image generation (Imagine)
+-Limited
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Video generation
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Grok API access
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Grok Build
+-Limited
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Grok Bot
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-Team management
+-Centralized billing and administration
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Usage analytics
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Team-wide privacy settings
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Custom Chat data retention
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-SAML/OIDC SSO
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Mix and match seat types
+-—
+-—
+-—
+-—
+-—
+-✓
+-✓
+-Invoice/PO billing
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-SCIM seat management
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Granular spend controls
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Group-level settings and spend limits
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Auto-run, browser, and network controls
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Repository, model, and MCP access controls
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Audit logs and service accounts
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Access, network, and audit controls for Grok Bot
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-Additional benefits
+-Priority model access at peak times
+-—
+-—
+-—
+-✓
+-✓
+-✓
+-✓
+-Earliest access to all products & models
+-—
+-—
+-—
+-—
+-✓
+-By seat tier
+-✓
+-Priority support
+-—
+-—
+-—
+-—
+-—
+-—
+-✓
+-X
+-Post, reply, and follow
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Premium checkmark
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-𝕏 Money APY
+-6.00% with Direct Deposit
+-6.00% with Direct Deposit
+-6.00%
+-6.00%
+-6.00%
+-By seat tier
+-By seat tier
+-𝕏 Money cashback
+-3% with Direct Deposit
+-3%
+-3%
+-3%
+-3%
+-By seat tier
+-By seat tier
+-Ad-free scrolling
+-—
+-Some surfaces
+-Most surfaces
+-Most surfaces
+-Most surfaces
+-Most surfaces
+-Most surfaces
+-Get paid to post
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Edit posts
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Customize your experience
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Create longer posts
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Write Articles
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Media Studio
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Advanced Analytics
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Bookmark folders
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Offline videos
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Background video playback
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Create communities
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Download videos
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Highlights tab
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Creator Subscriptions
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Reply boost
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Radar Search
+-—
+-✓
+-✓
+-✓
+-✓
+-✓
+-✓
+-Questions & Answers
+-What is the right plan for me?
+-↓
+-↑
+-We recommend Premium for new AI users, Super for daily agent users, and Ultra for power users. Plus is recommended for social creators with limited AI usage. The Teams plan is recommended for professionals collaborating with others, and larger organizations that need invoicing, pooled usage, or advanced security should choose Enterprise.
+-What are my payment options?
+-↓
+-↑
+-Self-serve plans support all major credit and debit cards. For invoice-based billing and wire transfers, please
+-contact us
+-to discuss the Enterprise plan.
+-How do usage limits work?
+-↓
+-↑
+-Every tier includes a pool of AI usage shared across Cursor and Grok. Within Grok, the pool covers Chat, Imagine, Voice, and Bot. Higher tiers include larger pools, and usage costs vary by product. Your allowance refreshes weekly, so one heavy day never wipes out your whole month.
+-If you reach your included usage, you can keep going with top-offs, or wait for your allowance to refresh. You'll always see your remaining usage in settings. See
+-our docs
+-for more details.
+-Is the Grok API included in my plan?
+-↓
+-↑
+-Paid plans include Grok API access. API usage is billed separately at standard model rates and doesn't draw from your plan's usage pool. See
+-model pricing
+-.
+-What models are supported?
+-↓
+-↑
+-Plus includes Grok models only. Premium and above include generous usage of Grok models but do not include an allowance for third-party models. Third-party models remain available in Cursor at API list price. You pay for exactly what you use, and you can set spending caps to manage costs.
+-Are prices inclusive of taxes?
+-↓
+-↑
+-All prices are exclusive of any applicable taxes. See our
+-Subscription Terms
+-for more information.
+-How can I see and manage Cursor's usage in my organization?
+-↓
+-↑
+-Admins can access usage information and key metrics through the
+-Admin Dashboard
+-.
+-How does Cursor use my data?
+-↓
+-↑
+-Privacy mode can be enabled in settings or by a team admin. When it is enabled, we guarantee that code data is not used for training by us or our model providers. You can learn more on our
+-Security
+-page.
+-Can I buy Cursor from a reseller or third party?
+-↓
+-↑
+-No. Subscriptions are only sold directly through X Subscription Corp. We do not authorize any resellers or third-party sellers. Subscriptions purchased from any other source are unauthorized and may be fraudulent, insecure, or obtained through abuse of our systems. These accounts may be suspended or terminated at any time. To protect your access and security, purchase the X Subscription only through our official website.
+-Get started with Cursor.
+-Download
+-⤓
+-Contact Sales
+-Product
+-Agents
+-Teams
+-Enterprise
+-Pricing
+-Code Review
+-CLI
+-Cloud Agents
+-Composer
+-Marketplace
+-↗
+-Resources
+-Download
+-Changelog
+-Docs
+-Learn
+-↗
+-Forum
+-↗
+-Help
+-↗
+-Workshops
+-Status
+-↗
+-Company
+-Careers
+-Blog
+-Community
+-Students
+-Brand
+-Future
+-Anysphere
+-↗
+-Legal
+-Terms of Service
+-Acceptable Use Policy
+-Grok Bot Terms
+-SpaceXSI Subscription Terms
+-↗
+-Privacy Policy
+-Cookie Policy
+-Data Use
+-Security
+-Connect
+-X
+-↗
+-LinkedIn
+-↗
+-YouTube
+-↗
+-©
+-2026
+-Anysphere, Inc.
+-🛡
+-SOC 2 | ISO27001 | ISO42001 | AIUC-1 Certified
+-🌐
+-English
+-↓
+-English
+-✓
+-简体中文
+-日本語
+-繁體中文
+-Español
+-Français
+-Português
+-한국어
+-Deutsch
+-हिन्दी
++SpaceX Super Intelligence LLC
++Terms
++Privacy
++Cookies
++AUP
++Privacy choices
++@grok
++@SpaceXSI

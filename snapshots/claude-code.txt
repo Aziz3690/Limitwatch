@@ -253,6 +253,11 @@ No
 Yes
 Yes
 Yes
+Claude for Google Workspace (beta)
+No
+Yes
+Yes
+Yes
 Claude for Microsoft 365
 No
 Yes
@@ -573,7 +578,7 @@ For large businesses operating at scale
 Get Enterprise plan
 Chat about your plan
 Seat price + usage at API rates
-US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.
+US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.
 All Team plan features, plus:
 Admins set user and org spend limits
 Role-based access with fine grained permissioning
@@ -661,6 +666,10 @@ Yes
 Yes
 Yes
 Claude Code
+Yes
+Yes
+Yes
+Claude for Google Workspace (beta)
 Yes
 Yes
 Yes
@@ -1247,7 +1256,7 @@ Console account
 How much does the Claude Enterprise plan cost?
 The
 Claude Enterprise plan
-is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or
+is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or
 contact sales
 for a tailored quote.
 Billing and payments
