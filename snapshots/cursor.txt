@@ -201,7 +201,7 @@ Not included
 Included
 Included
 Included
-Show all 36 rows
+Show all 38 rows
 Enterprise
 Need a custom plan?
 Talk to our sales team about custom rate limits, dedicated infrastructure, SSO, compliance requirements, and volume pricing for your organization.
@@ -297,7 +297,7 @@ Contact
 ©
 2026
 SpaceX Super Intelligence LLC
-Terms
+Terms and Policies
 Privacy
 Cookies
 AUP

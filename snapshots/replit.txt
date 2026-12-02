@@ -2,6 +2,7 @@ Pricing and Plans | Replit
 Skip to content
 Product
 Agent
+Missions
 Databases
 Security
 Integrations
@@ -37,6 +38,7 @@ Log in
 Sign up
 Product
 Agent
+Missions
 Databases
 Security
 Integrations

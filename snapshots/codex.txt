@@ -129,23 +129,14 @@ Supported countries
 OpenAI Crawlers
 Terms and policies
 Legacy APIs
-Agent Builder
-Overview
-Migration guide
-Node reference
-Safety in building agents
-Evals
-Getting started
-Working with evals
-Prompt optimizer
-External models
-Graders
+Migrate from Agent Builder
+Migrate from Evals
 Fine-tuning
 Optimization cycle
 Supervised fine-tuning
 Vision fine-tuning
-Direct preference optimization
 Best practices
+Graders
 Assistants API
 Migration guide
 Model catalog
@@ -227,10 +218,10 @@ Integrations and observability
 Evaluate agent workflows
 ChatKit
 Overview
+Server setup
 Customize
 Widgets
 Actions
-Advanced integrations
 Overview
 Function calling
 Search and retrieval
@@ -393,6 +384,7 @@ Guides
 UI guidelines
 Optimize Metadata
 Submit a Claude Code plugin
+Widget origin migration
 Security & Privacy
 Troubleshooting
 Resources
