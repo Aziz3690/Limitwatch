@@ -1,0 +1,223 @@
+--- previous
++++ current
+@@ -11,36 +11,3 @@
+-Devin
+-Plans and Pricing
+-Choose the perfect plan for your journey
+-SWE-2.1, our latest model, is now available →
+-INDIVIDUAL PLANS
+-Free
+-$0
+-Download
+-Light quota to code with agents
+-Limited model availability
+-Unlimited inline edits
+-Unlimited Tab completions
+-Pro
+-POPULAR
+-$20
+-per month
+-Select plan
+-Everything in Free, plus:
+-Increased quotas, including access to frontier models from OpenAI, Claude, Gemini, and SpaceXAI, plus leading open source models
+-Full model availability
+-Free use of SWE-2
+-Access to cloud agents (Devin Cloud)
+-Purchase extra usage at API pricing
+-2 concurrent sessions in Free mode
+-Use your ChatGPT plan
+-Max
+-NEW
+-$200
+-per month
+-Select plan
+-Everything in Pro, plus:
+-Access to Devin Bots
+-Significantly higher quotas
+-4 concurrent sessions in Free mode
+-Use your ChatGPT plan
+-TEAM PLANS
++Plans and pricing
++Teams and Enterprise
++Individual
+@@ -47,0 +15 @@
++Recommended
+@@ -50 +18,2 @@
+-Select plan
++Shared on-demand credits for up to 100 members
++Start with Teams
+@@ -52 +20,0 @@
+-Up to 100 users
+@@ -62 +30,2 @@
+-Get a Demo
++Built to scale across your organization
++Get a demo
+@@ -69,0 +39,31 @@
++Free
++$0
++Light quota to code with agents
++Download
++Light quota to code with agents
++Limited model availability
++Unlimited inline edits
++Unlimited Tab completions
++Pro
++$20
++per month
++Full model availability and cloud agents
++Get Pro
++Everything in Free, plus:
++Increased quotas, including frontier models from OpenAI, Claude, Gemini, and SpaceXAI
++Full model availability
++Free SWE model
++Access to cloud agents (Devin Cloud)
++Purchase extra usage at API pricing
++2 concurrent sessions in Free mode
++Use your ChatGPT plan
++Max
++$200
++per month
++Significantly higher quotas
++Get Max
++Everything in Pro, plus:
++Access to Devin Bots
++Significantly higher quotas
++4 concurrent sessions in Free mode
++Use your ChatGPT plan
+@@ -72 +72,6 @@
+-Compare Plans
++Compare plans
++Free
++Pro
++Max
++Teams
++Enterprise
+@@ -74,0 +80 @@
++Download
+@@ -76,0 +83 @@
++Get Pro
+@@ -79 +86,2 @@
+-Team
++Get Max
++Teams
+@@ -80,0 +89 @@
++Start
+@@ -82,0 +92,2 @@
++Get a demo
++Seats
+@@ -87 +98 @@
+-Up to 100 users
++Up to 100
+@@ -96,0 +108 @@
++–
+@@ -98 +110 @@
+-Free SWE-2
++Free SWE model
+@@ -99,0 +112 @@
++–
+@@ -101,0 +115,2 @@
++–
++–
+@@ -102,0 +118 @@
++–
+@@ -103,0 +120 @@
++–
+@@ -104,0 +122 @@
++–
+@@ -105,0 +124 @@
++–
+@@ -106,0 +126,3 @@
++–
++–
++–
+@@ -107,0 +130 @@
++–
+@@ -112,0 +136 @@
++–
+@@ -115,0 +140 @@
++–
+@@ -117,0 +143 @@
++–
+@@ -118,0 +145,4 @@
++–
++–
++–
++–
+@@ -119,0 +150 @@
++–
+@@ -120,0 +152,4 @@
++–
++–
++–
++–
+@@ -121,0 +157 @@
++–
+@@ -122,0 +159,4 @@
++–
++–
++–
++–
+@@ -124,0 +165,3 @@
++–
++–
++–
+@@ -125,0 +169,3 @@
++–
++–
++–
+@@ -127,0 +174,3 @@
++–
++–
++–
+@@ -129,0 +179,4 @@
++–
++–
++–
++–
+@@ -130,0 +184,4 @@
++–
++–
++–
++–
+@@ -132,0 +190,4 @@
++–
++–
++–
++–
+@@ -134,0 +196,3 @@
++–
++–
++–
+@@ -137,0 +202,19 @@
++SAML/OIDC SSO
++–
++–
++–
++SCIM provisioning
++–
++–
++–
++–
++Centralized enterprise admin controls
++–
++–
++–
++–
++Teamspace isolation
++–
++–
++–
++–
+@@ -139,4 +222,8 @@
+-SAML/OIDC SSO
+-SCIM provisioning
+-Centralized enterprise admin controls
+-Teamspace isolation
++–
++–
++–
++–
++Start your team on Devin
++Teams is self-serve at a flat $80/month.
++Start with Teams
++Get a demo
