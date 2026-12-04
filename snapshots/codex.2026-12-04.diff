@@ -1,0 +1,64 @@
+--- previous
++++ current
+@@ -27,0 +28,2 @@
++Training
++Build practical skills with guided API training
+@@ -96,0 +99 @@
++Training
+@@ -345,0 +349,4 @@
++Home
++Training
++Agents API
++GPT-Live
+@@ -401,0 +409 @@
++In your iOS or Android app
+@@ -439,0 +448 @@
++Upload creative assets
+@@ -442,0 +452 @@
++Insights queries
+@@ -445,0 +456 @@
++Introduction
+@@ -447,8 +457,0 @@
+-Ad Account
+-Audit Logs
+-Campaigns
+-Ad Groups
+-Ads
+-Insights
+-Files
+-Conversion Setup
+@@ -909,2 +912,2 @@
+-Ultrafast mode
+-access on Pro $500
++Ultrafast
++(on eligible tiers)
+@@ -1094,2 +1097 @@
+-GPT-5.6 Sol, Terra, and Luna rates remain unchanged. Credit prices alone don’t determine
+-included subscription usage; check your
++Check your
+@@ -1097 +1099,2 @@
+-for current limits.
++for your
++plan’s current limits.
+@@ -1136,3 +1139,3 @@
+-100 credits
+-10 credits
+-500 credits
++125 credits
++12.5 credits
++750 credits
+@@ -1140,3 +1143,3 @@
+-100 credits
+-10 credits
+-500 credits
++125 credits
++12.5 credits
++750 credits
+@@ -1175 +1178 @@
+-A typical GPT-5.6 Sol task may use 2-15 credits.
++A typical Codex task with GPT-6.2 Sol may use 2–15 credits.
+@@ -1190 +1193,3 @@
+-GPT-5.6 Sol’s promotional pricing is available at least through November 21, 2026.
++The GPT-5.6 Sol promotion for purchased credits ran at least through
++November 21, 2026, and has now ended. For past usage, the rates in effect at
++the time still apply.
