@@ -57,6 +57,8 @@ Blog
 Learnings and experiences from developers
 Cookbook
 Notebook examples for building with OpenAI models
+API playground
+Try the APIs and explore the code behind each example
 Learn
 Docs, videos, and demo apps for building with OpenAI
 Community
@@ -183,6 +185,7 @@ Configuring Agents
 Sessions
 Run and continue sessions
 Events and items
+Memory and history
 Manage sessions
 Scheduled automations
 Automatic review
@@ -751,6 +754,7 @@ Developer blog
 Showcase
 Blog
 Cookbook
+API playground
 Learn
 Community
 Docs
