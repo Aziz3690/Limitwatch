@@ -1,0 +1,406 @@
+--- previous
++++ current
+@@ -40,2 +40,3 @@
+-Explore plans
+-Start for free. Upgrade as you grow.
++Pricing
++Start for free. Upgrade as you go.
++Monthly
+@@ -43,2 +44,4 @@
+-Save up to 28%
+-Monthly
++Save up to
++28
++%
++with yearly billing
+@@ -47,2 +50,3 @@
+-/ month
+-Build for free with usage and hosting limits.
++/month
++Free forever, no card required
++Try Bolt with daily limits. No credit card.
+@@ -50,2 +54 @@
+-1M tokens/month
+-300K daily token limit (~3 prompts)
++You get:
+@@ -53,0 +57,6 @@
++300K tokens daily limit
++1M tokens per month
++Bolt branding on websites
++10MB file upload limit
++Website hosting
++Up to 333k web requests
+@@ -55,8 +63,0 @@
+-Website hosting
+-Not included:
+-Custom domains
+-Not included:
+-Limited hosting capacity
+-Not included:
+-Custom branding
+-MOST POPULAR
+@@ -65,2 +66,3 @@
+-/ month
+-Get more building and hosting capacity, custom domains, and more.
++/month
++Billed monthly
++Everything in Free, plus real app capacity and your own domain.
+@@ -68 +70,3 @@
+-10M tokens/month with rollover
++You get:
++Public and private projects
++Unlimited collaborators
+@@ -70 +74,21 @@
+-Custom domains
++Start at 10M tokens per month
++No Bolt branding on websites
++Share sites privately
++100MB file upload limit
++Website hosting
++Up to 1M web requests
++Unused tokens roll over to next month
++Custom domain support
++SEO boosting
++Unlimited databases
++Expanded database capacity
++Choice of database provider
++Image editing with AI
++Teams
++Popular
++$30
++/month
++Per member, billed monthly
++Everything in Pro, plus shared capacity and team controls for collaboration.
++Start a team
++You get everything in Pro, plus:
+@@ -72,18 +96,4 @@
+-Expanded hosting capacity
+-Choice of database provider
+-Secure data storage with SOC 2 Type II
+-Connectors and MCPs
+-Access to the newest AI models
+-SEO boosting
+-Teams
+-$30
+-/ month / member
+-Get everything in Pro, plus collaboration tools.
+-Great for small teams.
+-Get Teams
+-10M tokens/month with rollover
+-No daily token limit
+-Unlimited collaborators
+-Priority support
+-Secure data storage with SOC 2 Type II
+-Customizable publishing and sharing settings
++Centralized billing
++Team-level access management
++Granular admin controls & user provisioning
++Share with your organization
+@@ -91,2 +101 @@
+-Design system tools
+-Simplified billing
++Design System knowledge with per-package prompts
+@@ -94,35 +102,0 @@
+-Custom pricing
+-Get customized and scalable features, plus advanced security and Bolt support.
+-Book a demo
+-Unlimited tokens, priced by usage
+-24/7 Bolt support
+-SOC 2 Type II, plus SSO and data governance
+-Dedicated infrastructure and account manager
+-Data governance & retention features
+-Custom contracts and invoicing
+-Trusted by teams shipping with AI
+-Trusted by Accenture, Shopify, Google, Cloudflare, AWS, Microsoft, Salesforce, Meta
+-Security and compliance
+-Enterprise-grade security and compliance certifications
+-Learn more
+-Free
+-Pro
+-Teams
+-Enterprise
+-Pro
+-plan comparison
+-Compare
+-Usage & Tokens
+-Free
+-Start free
+-Pro
+-Get Pro
+-Teams
+-Get Teams
+-Enterprise
+-Book a demo
+-Usage & Tokens
+-Monthly AI Tokens
+-1M
+-Starts at 10M
+-Starts at 10M per member
+@@ -130,202 +104,14 @@
+-Daily Token Limit
+-300K
+-No Limit
+-No Limit
+-No Limit
+-Unused Tokens roll over
+-—
+-Not included
+-Included
+-Included
+-Included
+-File Upload Limit
+-10MB
+-100MB
+-100MB
+-Custom
+-Web Requests / Month
+-333K
+-1M
+-Up to 1M
+-Custom
+-Access to Best & Newest AI Models
+-—
+-Not included
+-Included
+-Included
+-Included
+-Projects & Hosting
+-Public & Private Projects
+-Included
+-Included
+-Included
+-Included
+-Bolt Branding removed
+-—
+-Not included
+-Included
+-Included
+-Included
+-Custom Domains
+-—
+-Not included
+-Included
+-Included
+-Included
+-Private Sharing
+-—
+-Not included
+-Included
+-Included
+-Included
+-Website Hosting
+-Included
+-Included
+-Included
+-Included
+-SEO Boost for Published Sites
+-—
+-Not included
+-Included
+-Included
+-Included
+-Team Templates
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Collaboration
+-Collaborators
+-Up to 3
+-Unlimited
+-Unlimited
+-Unlimited
+-Centralized Billing
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Team-Level Access Management
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Granular Admin Controls
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Org-Wide Sharing
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Integrations & Data
+-Connectors & MCPs
+-—
+-Not included
+-Included
+-Included
+-Included
+-Private NPM Registries
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Design System Knowledge
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Security & Support
+-Single Sign-On (SSO)
+-—
+-Not included
+-—
+-Not included
+-Included
+-Included
+-Audit Logs
+-—
+-Not included
+-—
+-Not included
+-—
+-Not included
+-Included
+-SOC 2, GDPR, ISO 27001
+-Included
+-Included
+-Included
+-Included
+-Advanced Security Reviews
+-—
+-Not included
+-—
+-Not included
+-—
+-Not included
+-Included
+-Dedicated Infrastructure
+-—
+-Not included
+-—
+-Not included
+-—
+-Not included
+-Included
+-Data Governance & Retention
+-—
+-Not included
+-—
+-Not included
+-—
+-Not included
+-Included
+-Dedicated Account Manager
+-—
+-Not included
+-—
+-Not included
+-—
+-Not included
+-Included
+-Flexible Billing, Procurement & MSA
+-—
+-Not included
+-—
+-Not included
+-—
+-Not included
+-Included
+-Support
+-Community
+-Email
+-Priority
+-24/7 Priority
+-FAQs
+-Everything
+-you
+-need
+-to
+-know
+-about
+-the
+-product
+-and
+-billing.
+-Visit help center
++Everything in Teams, built for scale, security, and compliance.
++Get advanced security, compliance, and 24/7 support. Customized to your team's exact needs.
++Book a Demo
++You get everything in Pro, plus:
++Advanced security (SSO, audit logs, compliance support)
++Granular admin controls & user provisioning
++Dedicated account manager & 24/7 priority support
++Custom workflows, integrations & SLAs
++Scalable for large teams and high-volume usage
++Flexible billing & procurement options
++Data governance & retention policies
++Hands-on onboarding & enterprise training
++Frequently asked questions
++Everything you need to know about the product and billing.
+@@ -339,0 +126 @@
++Teams plans give you centralized billing, team settings, and a shared workspace for collaborating on Bolt projects. You pay per team member, and paid members get a monthly token allowance based on your plan. Tokens aren’t shared between members. You can also add free members who can view team projects. But since free members don’t get tokens, they can’t send prompts.
+@@ -340,0 +128,3 @@
++On paid plans, yes. Unused tokens from your monthly allowance stay in your balance for up to two months, as long as your paid subscription is active. Free plan tokens don’t roll over. To see how token rollover works with examples, check the
++Token rollover FAQs
++.
+@@ -341,0 +132 @@
++With an annual plan, you pay for the full year up front at a discounted price. With a monthly plan, you pay month by month. In both cases, your token allowance refreshes once a month, and any tokens you don’t use stay in your balance for up to two months after you receive them.
+@@ -342,0 +134,9 @@
++Yes. On the
++Billing & usage
++page, go to
++Billing details
++. Click
++Upgrade
++to move to a bigger plan, or
++Downgrade
++to switch to a smaller one. Upgrades apply right away, and downgrades start at your next billing date. On an annual plan, that date is your annual renewal.
+@@ -343,0 +144,10 @@
++Yes, anytime. On the
++Billing & usage
++page, click
++Cancel subscription
++under
++Billing details
++. Your plan and unused tokens stay active until your current billing period ends, then your account moves to the Free plan.
++If you change your mind, you can
++undo a cancellation
++before it goes into effect.
+@@ -345,15 +155,4 @@
+-Are you ready?
+-Start
+-building
+-today
+-Join
+-thousands
+-of
+-teams
+-shipping
+-faster
+-with
+-our
+-enterprise
+-platform.
+-Start building
++The Free plan includes 1 million tokens a month, with a daily limit of 300,000. Free plan tokens don’t roll over.
++For additional information, please visit our
++Help Center
++.
+@@ -376,0 +176 @@
++Acceptable Use Policy
