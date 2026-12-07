@@ -243,18 +243,71 @@ How does Teams pricing work?
 Teams is a flat $80/month for up to 100 members, with no per-seat price. The subscription is added to your team's shared on-demand credits each month, and any usage beyond that draws from on-demand credits that admins top up as needed.
 What is included in the Free plan?
 The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.
+Surfaces
+Devin Cloud
+Devin Desktop
+Devin CLI
+Mobile
+Features
+DeepWiki
+Review
+Bots
+Security
+Devin Oncall
+Devin Apps
+Platform
+Cost Controls
+Analytics
+Automations
+Plugins
+Outposts
+Windows VM
+MacOS VM
+Models
+Fusion
+SWE
+Evals
+Use cases
+Code review
+Codebase understanding
+Vulnerability remediation
+Enterprise
+Enterprise
+Healthcare
+Financial services
+Gaming
+Public sector
+Programs
+AI Productivity Guarantee
+Devin for Startups
+Partnerships
+Learn
+Documentation
+Changelog
+Devin University
+Devin community
+Blog
+Explore
+Customers
+Pricing
+Download
+Log in
+Get started
 Company
-Careers
-Brand
 About
+Brand
+Careers
+Contact sales
 Support
-Legal
+Get a demo
+Legal & Trust
 Terms of Service
 Acceptable Use Policy
 Privacy Policy
 Data Use
 Your Privacy Choices
-Connect
+Trust Center
+Social
 X
 LinkedIn
 YouTube
