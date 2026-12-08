@@ -38,9 +38,12 @@ Claude Ship
 Code Review
 Managed Agents
 For developers
+Changelog
 Claude Academy
 Community
+Cookbooks
 Developer blog
+Platform Docs
 Developer docs
 Console
 Enterprise
