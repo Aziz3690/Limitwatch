@@ -588,6 +588,7 @@ Environments
 Modes
 Local environments
 Git worktrees
+Dev box
 Codex Cloud
 Cloud environments
 Build with Codex

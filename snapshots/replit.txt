@@ -151,7 +151,6 @@ Enterprise
 Pricing
 Resources
 Templates
-Gallery
 Customer stories
 Docs
 Blog

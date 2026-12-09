@@ -79,6 +79,7 @@ Insights
 Resources
 Articles
 Webinars
+Changelog
 Customer stories
 Marketplace
 Anthropic news
@@ -1393,6 +1394,7 @@ Resources
 Overview
 Articles
 Webinars
+Changelog
 Claude partner network
 Claude Academy
 Customer stories
@@ -1494,6 +1496,7 @@ Resources
 Overview
 Articles
 Webinars
+Changelog
 Claude partner network
 Claude Academy
 Customer stories

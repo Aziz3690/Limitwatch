@@ -204,6 +204,7 @@ Included
 Show all 38 rows
 Enterprise
 Need a custom plan?
+Contact Sales
 Talk to our sales team about custom rate limits, dedicated infrastructure, SSO, compliance requirements, and volume pricing for your organization.
 Contact Sales
 Custom rate limits
