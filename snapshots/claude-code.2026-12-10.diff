@@ -1,0 +1,38 @@
+--- previous
++++ current
+@@ -139,0 +140,2 @@
++Claude Duet
++§
+@@ -179,0 +182,2 @@
++§
++Claude Duet availability depends on your billing country.
+@@ -255,0 +260,7 @@
++No
++Yes
++Yes
++Yes
++New
++Claude Duet
++More information
+@@ -566 +577,2 @@
+-Claude Code and Claude Cowork
++Claude Code and Claude Duet
++§
+@@ -596,0 +609,4 @@
++Claude Duet (private beta, on request)
++§
++§
++Claude Duet availability depends on your billing country.
+@@ -675,0 +692,6 @@
++New
++Claude Duet
++More information
++Yes
++Private beta
++Private beta
+@@ -1248 +1270 @@
+-. Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, and Claude Code all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for
++. Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, Claude Code, and Claude Duet all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for
+@@ -1259,0 +1282,2 @@
++Is Claude Duet included in my plan?
++Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.

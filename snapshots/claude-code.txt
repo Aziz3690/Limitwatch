@@ -137,6 +137,8 @@ New
 Hand off and schedule tasks
 Claude Data, plus Sheets and Whiteboards (beta)
 Claude Code
+Claude Duet
+§
 Claude Science
 Projects
 More Claude models
@@ -177,6 +179,8 @@ How fast you reach a limit depends on the model you use, how long your chats are
 No 5-hour limit for
 verified accounts
 .
+§
+Claude Duet availability depends on your billing country.
 Prices shown don’t include applicable tax. Price and plans are subject to change at Anthropic's discretion.
 Price and plans are subject to change at Anthropic's discretion.
 Compare
@@ -253,6 +257,13 @@ Yes
 Yes
 Yes
 Claude Code
+No
+Yes
+Yes
+Yes
+New
+Claude Duet
+More information
 No
 Yes
 Yes
@@ -563,7 +574,8 @@ $100
 Per seat / month if billed annually.
 $125
 if billed monthly.
-Claude Code and Claude Cowork
+Claude Code and Claude Duet
+§
 Claude Design, Slides, and Docs
 Claude Data, plus Motion, Sheets, and Whiteboards (beta)
 Claude Science
@@ -594,6 +606,10 @@ Network-level access control
 IP allowlisting
 HIPAA-ready offering available
 Claude Security (beta)
+Claude Duet (private beta, on request)
+§
+§
+Claude Duet availability depends on your billing country.
 Usage limits
 apply. Prices shown don’t include applicable tax. Price and plans are subject to change at Anthropic's discretion.
 Usage limits
@@ -673,6 +689,12 @@ Claude Code
 Yes
 Yes
 Yes
+New
+Claude Duet
+More information
+Yes
+Private beta
+Private beta
 Claude for Google Workspace (beta)
 Yes
 Yes
@@ -1245,7 +1267,7 @@ verified accounts
 What are the usage limits on each plan, and what happens when I hit them?
 Every plan has
 usage limits
-. Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, and Claude Code all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for
+. Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, Claude Code, and Claude Duet all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for
 verified accounts
 . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on
 usage credits
@@ -1257,6 +1279,8 @@ Claude Code
 is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a
 Console account
 .
+Is Claude Duet included in my plan?
+Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.
 How much does the Claude Enterprise plan cost?
 The
 Claude Enterprise plan

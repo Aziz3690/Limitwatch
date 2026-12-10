@@ -353,6 +353,8 @@ Home
 Training
 Agents API
 GPT-Live
+Decisions API
+Security and Guardrails
 Overview
 Plugins
 Sign in with ChatGPT
