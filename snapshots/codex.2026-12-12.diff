@@ -1,0 +1,96 @@
+--- previous
++++ current
+@@ -108 +108 @@
+-Using GPT-6.2
++Using GPT-6.3
+@@ -118,0 +119 @@
++Persistent reasoning
+@@ -121,0 +123,2 @@
++Audio understanding
++Video understanding
+@@ -253,0 +257 @@
++Video understanding
+@@ -279,0 +284 @@
++Audio understanding
+@@ -767,0 +773 @@
++Evaluating and tuning GPT-Live conversations with Audio Understanding
+@@ -772 +777,0 @@
+-Prompting GPT-Live for languages and regional accents
+@@ -905 +910,3 @@
+-GPT-6.1 Sol and GPT-6 Luna
++Model options
++include GPT-6.3 Astra,
++GPT-6.2 Sol, and GPT-6 Luna
+@@ -989,3 +996,3 @@
+-For model guidance, see
+-GPT-6.1 Sol
+-,
++Compare
++GPT-6.3 Astra
++and
+@@ -993,2 +1000,2 @@
+-, and
+-Models
++, or see
++all models
+@@ -1005,0 +1013,3 @@
++GPT-6.3 Astra
++18-150
++18-150
+@@ -1034 +1044,2 @@
+-usage limits as Plus for most features.
++usage limits as Plus for most features. GPT-6.3 Astra usage limits
++differ on these plans.
+@@ -1048,0 +1060 @@
++On ChatGPT Business, Fast uses the Standard rate through December 31, 2026.
+@@ -1051,0 +1064,3 @@
++GPT-6.3 Astra
++2x
++2x
+@@ -1101,0 +1117,3 @@
++With GPT-6.3 Astra, audio and video use input tokens. For video, sampled frames
++count as image input. Any audio processed counts as 20 input tokens per second.
++There’s no separate video fee.
+@@ -1117,0 +1136,4 @@
++GPT-6.3 Astra
++200 credits
++10 credits
++1,000 credits
+@@ -1187,4 +1209,5 @@
+-For USD usage-based billing, GPT-6.2 Astra at Standard speed costs $8
+-per million input tokens, $0.40 per million cached input tokens, and
+-$40 per million output tokens. GPT-6.2 Sol costs $2, $0.10, and $10
+-per million input, cached input, and output tokens, respectively. See
++For USD usage-based billing at Standard speed, GPT-6.3 Astra and
++GPT-6.2 Astra each cost $8 per million input tokens, $0.40 per million
++cached input tokens, and $40 per million output tokens. GPT-6.2 Sol
++costs $2, $0.10, and $10 per million input, cached input, and output
++tokens, respectively. See
+@@ -1320,4 +1343,7 @@
+-GPT-6.2 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
+-and Edu in ChatGPT Work on web, mobile, and desktop, and in the Codex app and CLI.
+-Both models are off by default in Enterprise and Edu workspaces. An administrator
+-must enable them in the
++GPT-6.3 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
++and Edu in ChatGPT Work on the web, mobile, and desktop, and in the Codex app
++and CLI. As GPT-6.3 Astra rolls out, check the model picker or use
++/model
++in
++the Codex CLI to see which models you can use.
++In managed workspaces, access depends on
+@@ -1326,4 +1352,3 @@
+-In ChatGPT, GPT-6.1 Sol is available in Work and Codex, not Chat. For Enterprise
+-and Edu, the model is off by default until an administrator enables it. Using
+-it in ChatGPT Work or Codex also requires access to the respective surface.
+-API-key access follows API model availability.
++API-key access follows
++API model availability
++.
+@@ -1360,2 +1385 @@
+-GPT-6.2 Astra and GPT-6.2 Sol
+-GPT-6.1 Sol
++GPT-6.3 Astra and GPT-6.2 Sol
+@@ -1523,2 +1547 @@
+-GPT-6.2 Astra and GPT-6.2 Sol
+-GPT-6.1 Sol
++GPT-6.3 Astra and GPT-6.2 Sol

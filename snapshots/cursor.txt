@@ -280,6 +280,7 @@ API overview
 Chat API
 Voice API
 Changelog
+Merchants
 Docs
 Console
 Resources
