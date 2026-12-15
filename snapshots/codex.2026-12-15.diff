@@ -1,0 +1,120 @@
+--- previous
++++ current
+@@ -81,0 +82 @@
++Home
+@@ -485,2 +486,2 @@
+-Use ChatGPT
+-Get started with Work
++Get started with ChatGPT
++Use ChatGPT for work
+@@ -524,0 +526 @@
++Skydive
+@@ -696 +698 @@
+-ChatGPT Work
++ChatGPT
+@@ -750,0 +753,13 @@
++Courses
++Walkthroughs
++Training by role
++Business users
++Builders
++Admins
++Training by product
++ChatGPT
++Codex
++Dots
++Sites
++API Platform
++Home
+@@ -772,0 +788 @@
++Building a photorealistic browser game with GPT-6.3 Astra
+@@ -777 +792,0 @@
+-Time awareness and async input for personal agents
+@@ -837,2 +852,2 @@
+-Use ChatGPT
+-Get started with Work
++Get started with ChatGPT
++Use ChatGPT for work
+@@ -867,2 +882,10 @@
+-ChatGPT Work and Codex are included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan
+-ChatGPT Work and Codex share pricing, credits, and usage limits.
++Compare ChatGPT and Codex plans, usage limits, credits, and feature availability.
++If your Plus, Pro, or Business plan shares an allowance between ChatGPT and
++Codex, text replies on Instant don’t count toward it. If ChatGPT switches
++to higher reasoning or generates an image, that step counts even if you
++started on Instant. Check
++Settings
++>
++Usage
++for your remaining
++allowance and reset times.
+@@ -1052 +1075 @@
+-in Codex or ChatGPT Work.
++in Codex or ChatGPT.
+@@ -1116,0 +1140 @@
++GPT-6.2 Sol and GPT-6.2 Sol Work have the same token rates at Standard speed.
+@@ -1236 +1260 @@
+-ChatGPT Work usage and cost
++ChatGPT usage and cost
+@@ -1273,5 +1297,12 @@
+-We want you to be able to complete work already in progress. If you reach your
+-usage limits during an active turn, the agent will be able to continue working
+-on that turn, subject to fair use limits.
+-ChatGPT Plus and Pro users who reach their usage limit can purchase additional
+-credits to continue working without needing to upgrade their existing plan.
++If you reach a limit during a Codex turn, check your
++usage
++dashboard
++to see when the limit
++resets. If you use up your shared allowance on Plus, Pro, or Business, you
++can still start a text chat on Instant in ChatGPT.
++On Plus and Pro, if you keep using Codex after you reach your included
++limit, eligible requests can automatically use
++credits you already
++have
++. You can also buy more
++credits without changing plans.
+@@ -1286,5 +1317,4 @@
+-Image generation counts toward the same general usage limits as local
+-messages and cloud chats. Image generations use included limits 3-5x faster on
+-average than similar turns without image generation, depending on
+-image quality and size. After you reach your included limits, image generation
+-also draws from
++Built-in image generation in Codex counts toward the same limits as local
++messages and cloud chats. On average, generating an image uses 3–5 times as
++much of your allowance as a similar turn without an image, depending on image
++quality and size. After you reach your included limits, you can use
+@@ -1292,4 +1322,9 @@
+-.
+-Image generation isn’t available on the Free plan. When you use Codex with an
+-API key, API pricing applies to image generation instead of included ChatGPT
+-usage limits.
++on eligible plans.
++The Free plan doesn’t include built-in image generation in Codex. You can
++still
++create images in ChatGPT
++with separate limits.
++If you use Codex with an API key,
++API pricing
++applies
++instead of your ChatGPT limits.
+@@ -1339 +1374 @@
+-Use Work
++Use ChatGPT
+@@ -1344 +1379 @@
+-and Edu in ChatGPT Work on the web, mobile, and desktop, and in the Codex app
++and Edu in ChatGPT on the web, mobile, and desktop, and in the Codex app
+@@ -1356 +1391 @@
+-is available in Work and Codex on
++is available for supported tasks in ChatGPT and Codex on
+@@ -1358,3 +1393 @@
+-UAE inference residency. It isn’t available in Chat. Access requires the corresponding
+-surface; Enterprise access also depends on workspace availability and
+-administrator controls. Overall Work and Codex plan limits are unchanged.
++UAE inference residency. The models you can select depend on your workspace and administrator controls.
+@@ -1370 +1403 @@
+-ChatGPT Work on the web
++Multi-step tasks in ChatGPT on the web
+@@ -1538 +1571 @@
+-ChatGPT Work on the web
++Multi-step tasks in ChatGPT on the web

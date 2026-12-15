@@ -143,6 +143,7 @@ Audit logs
 4x+ included usage than Pro
 $70 monthly total credits for Pro+
 Access to Copilot Fusion Standard, High, and Max
+Best value
 Max
 For sustained, high-volume agent workflows with GitHub Copilot.
 $
@@ -154,7 +155,6 @@ Everything in Pro+ and:
 Priority access to new models and features
 2.9x+ included usage than Pro+
 $200 monthly total credits for Max
-Best value
 GitHub Copilot is available on your favorite platforms:
 GitHub
 GitHub
@@ -662,6 +662,7 @@ OpenAI GPT-6.1 Sol
 OpenAI GPT-6.1 Terra
 OpenAI GPT-6.2 Astra
 OpenAI GPT-6.2 Sol
+OpenAI GPT-6.3 Astra
 Microsoft MAI-Code-1.1-Flash
 Microsoft MAI Code 2
 Microsoft MAI Code 2 Flash
@@ -703,6 +704,7 @@ OpenAI GPT-6.1 Sol
 OpenAI GPT-6.1 Terra
 OpenAI GPT-6.2 Astra
 OpenAI GPT-6.2 Sol
+OpenAI GPT-6.3 Astra
 Microsoft MAI-Code-1.1-Flash
 Microsoft MAI Code 2
 Microsoft MAI Code 2 Flash
@@ -744,6 +746,7 @@ OpenAI GPT-6.1 Sol
 OpenAI GPT-6.1 Terra
 OpenAI GPT-6.2 Astra
 OpenAI GPT-6.2 Sol
+OpenAI GPT-6.3 Astra
 Microsoft MAI-Code-1.1-Flash
 Microsoft MAI Code 2
 Microsoft MAI Code 2 Flash
@@ -785,6 +788,7 @@ OpenAI GPT-6.1 Sol
 OpenAI GPT-6.1 Terra
 OpenAI GPT-6.2 Astra
 OpenAI GPT-6.2 Sol
+OpenAI GPT-6.3 Astra
 Microsoft MAI-Code-1.1-Flash
 Microsoft MAI Code 2
 Microsoft MAI Code 2 Flash

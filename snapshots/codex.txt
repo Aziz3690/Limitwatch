@@ -79,6 +79,7 @@ reasoning_effort
 realtime
 prompt caching
 Primary navigation
+Home
 API
 ChatGPT
 Docs
@@ -482,8 +483,8 @@ Overview
 Home
 Get started
 Quickstart
-Use ChatGPT
-Get started with Work
+Get started with ChatGPT
+Use ChatGPT for work
 Meet dots
 Import from another agent
 Foundations
@@ -522,6 +523,7 @@ Codex Micro
 Capabilities
 Browser
 Computer use
+Skydive
 Voice
 Composer Predictions
 Plugins
@@ -693,7 +695,7 @@ Roll out a gateway
 ChatGPT EDU
 Education plans
 Higher education setup
-ChatGPT Work
+ChatGPT
 Overview
 Cloud security
 Local security
@@ -748,6 +750,19 @@ Sales
 Life Sciences
 Education
 Home
+Courses
+Walkthroughs
+Training by role
+Business users
+Builders
+Admins
+Training by product
+ChatGPT
+Codex
+Dots
+Sites
+API Platform
+Home
 Videos
 Showcase
 OpenAI Academy
@@ -770,11 +785,11 @@ Docs
 Showcase
 All posts
 Recent
+Building a photorealistic browser game with GPT-6.3 Astra
 Evaluating and tuning GPT-Live conversations with Audio Understanding
 Production monitoring with Codex
 Building security review into your SDLC with Codex Security
 How I stay in the flow with Ultrafast
-Time awareness and async input for personal agents
 Topics
 General
 API
@@ -834,8 +849,8 @@ Ask AI
 Home
 Get started
 Quickstart
-Use ChatGPT
-Get started with Work
+Get started with ChatGPT
+Use ChatGPT for work
 Meet dots
 Import from another agent
 Foundations
@@ -864,8 +879,16 @@ Open Source
 Copy Page
 Pricing
 Copy Page
-ChatGPT Work and Codex are included in your ChatGPT Free, Go, Plus, Pro, Business, Edu, or Enterprise plan
-ChatGPT Work and Codex share pricing, credits, and usage limits.
+Compare ChatGPT and Codex plans, usage limits, credits, and feature availability.
+If your Plus, Pro, or Business plan shares an allowance between ChatGPT and
+Codex, text replies on Instant don’t count toward it. If ChatGPT switches
+to higher reasoning or generates an image, that step counts even if you
+started on Instant. Check
+Settings
+>
+Usage
+for your remaining
+allowance and reset times.
 Included usage:
 Your ChatGPT plan includes a usage allowance. See
 plan options
@@ -1049,7 +1072,7 @@ ChatGPT for
 Excel
 on Plus and Pro.
 GPT-6.1 Sol usage drawn from your subscription has no long-context surcharge
-in Codex or ChatGPT Work.
+in Codex or ChatGPT.
 Speed multipliers
 Speed multipliers are relative to Standard mode for the same model, where
 available. Credits / PAYG means purchased credits and Enterprise pay-as-you-go
@@ -1114,6 +1137,7 @@ tokens, cached input tokens, and output tokens.
 Learn more about
 tokens
 .
+GPT-6.2 Sol and GPT-6.2 Sol Work have the same token rates at Standard speed.
 With GPT-6.3 Astra, audio and video use input tokens. For video, sampled frames
 count as image input. Any audio processed counts as 20 input tokens per second.
 There’s no separate video fee.
@@ -1233,7 +1257,7 @@ credit-based rate card
 . If your Enterprise agreement specifies usage-based billing in USD, use the
 Enterprise USD rate card
 and your agreement instead. Workspace administrators can also review
-ChatGPT Work usage and cost
+ChatGPT usage and cost
 .
 Invite friends and coworkers
 Eligible users can send Codex invitations from the profile menu in the
@@ -1270,11 +1294,18 @@ voice costs 1.25 credits per minute. This rate also applies when Plus and Pro
 users spend additional credits. ChatGPT Voice in Desktop isn’t available via API
 key.
 What happens when you hit usage limits?
-We want you to be able to complete work already in progress. If you reach your
-usage limits during an active turn, the agent will be able to continue working
-on that turn, subject to fair use limits.
-ChatGPT Plus and Pro users who reach their usage limit can purchase additional
-credits to continue working without needing to upgrade their existing plan.
+If you reach a limit during a Codex turn, check your
+usage
+dashboard
+to see when the limit
+resets. If you use up your shared allowance on Plus, Pro, or Business, you
+can still start a text chat on Instant in ChatGPT.
+On Plus and Pro, if you keep using Codex after you reach your included
+limit, eligible requests can automatically use
+credits you already
+have
+. You can also buy more
+credits without changing plans.
 Business, Edu, and Enterprise plans with
 flexible
 pricing
@@ -1283,16 +1314,20 @@ All users may also run extra local chats using an API key, with usage charged at
 standard API rates
 .
 How does image generation count toward usage limits?
-Image generation counts toward the same general usage limits as local
-messages and cloud chats. Image generations use included limits 3-5x faster on
-average than similar turns without image generation, depending on
-image quality and size. After you reach your included limits, image generation
-also draws from
+Built-in image generation in Codex counts toward the same limits as local
+messages and cloud chats. On average, generating an image uses 3–5 times as
+much of your allowance as a similar turn without an image, depending on image
+quality and size. After you reach your included limits, you can use
 credits
-.
-Image generation isn’t available on the Free plan. When you use Codex with an
-API key, API pricing applies to image generation instead of included ChatGPT
-usage limits.
+on eligible plans.
+The Free plan doesn’t include built-in image generation in Codex. You can
+still
+create images in ChatGPT
+with separate limits.
+If you use Codex with an API key,
+API pricing
+applies
+instead of your ChatGPT limits.
 Where can I see my current usage limits?
 You can find your current limits in the
 usage
@@ -1336,12 +1371,12 @@ MCP
 server adds more context to your messages and uses
 more of your limit. Disable MCP servers when you don’t need them.
 For guidance on choosing and scoping tasks, see
-Use Work
+Use ChatGPT
 efficiently
 .
 Feature availability
 GPT-6.3 Astra and GPT-6.2 Sol are available on Plus, Pro, Business, Enterprise,
-and Edu in ChatGPT Work on the web, mobile, and desktop, and in the Codex app
+and Edu in ChatGPT on the web, mobile, and desktop, and in the Codex app
 and CLI. As GPT-6.3 Astra rolls out, check the model picker or use
 /model
 in
@@ -1353,11 +1388,9 @@ API-key access follows
 API model availability
 .
 GPT-6.1 Terra
-is available in Work and Codex on
+is available for supported tasks in ChatGPT and Codex on
 Plus, Pro, Business, Enterprise, and Edu plans. It does not support
-UAE inference residency. It isn’t available in Chat. Access requires the corresponding
-surface; Enterprise access also depends on workspace availability and
-administrator controls. Overall Work and Codex plan limits are unchanged.
+UAE inference residency. The models you can select depend on your workspace and administrator controls.
 Feature
 ChatGPT Plus
 ChatGPT Pro
@@ -1367,7 +1400,7 @@ API Key
 Access and surfaces
 Codex cloud
 —
-ChatGPT Work on the web
+Multi-step tasks in ChatGPT on the web
 —
 ChatGPT desktop app for local chats
 Codex CLI
@@ -1535,7 +1568,7 @@ Enterprise
 API Key
 Access and surfaces
 Codex cloud
-ChatGPT Work on the web
+Multi-step tasks in ChatGPT on the web
 ChatGPT desktop app for local chats
 Codex CLI
 IDE extension
