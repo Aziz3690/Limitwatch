@@ -271,7 +271,7 @@ Evals
 Use cases
 Code review
 Codebase understanding
-Vulnerability remediation
+Cybersecurity
 Enterprise
 Enterprise
 Healthcare
@@ -289,7 +289,8 @@ Devin University
 Devin community
 Blog
 Explore
-Customers
+Customer
+case studies
 Pricing
 Download
 Log in

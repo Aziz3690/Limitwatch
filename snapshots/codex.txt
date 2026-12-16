@@ -133,6 +133,7 @@ Amazon Bedrock
 Google Cloud
 Resources
 Changelog
+Tokenizer
 Deprecations
 Supported countries
 OpenAI Crawlers
@@ -394,6 +395,7 @@ Test and publish
 Connect and test your plugin
 Submit and publish
 Submit desktop-only plugins
+Plugin analytics
 Submission error reference
 Conversion specs
 Restaurant reservation spec
