@@ -24,6 +24,7 @@ Unlimited collaborators
 5 lovable.app domains
 Invite-only publishing
 Publish websites that only people you invite can open. Invite up to 10 people per project.
+SSO
 Cloud
 Community support
 Pro
@@ -44,6 +45,7 @@ On-demand credit top-ups
 Unlimited lovable.app domains
 Custom domains
 User roles & permissions
+SSO
 Per-member credit limits
 Remove the Lovable badge
 Email support
@@ -64,7 +66,6 @@ Team workspace
 Role-based access
 Workspace publish
 Publish websites that are only accessible to logged in workspace members.
-SSO
 Security center
 Design templates
 Priority support

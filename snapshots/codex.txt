@@ -141,12 +141,6 @@ Terms and policies
 Legacy APIs
 Migrate from Agent Builder
 Migrate from Evals
-Fine-tuning
-Optimization cycle
-Supervised fine-tuning
-Vision fine-tuning
-Best practices
-Graders
 Assistants API
 Migration guide
 Model catalog
