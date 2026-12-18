@@ -13,7 +13,6 @@ Claude Security
 Claude Science
 Capabilities
 Artifacts
-Connectors
 Plugins
 Skills
 Extensions
@@ -70,9 +69,6 @@ K-12 teachers
 Life sciences
 Manufacturing
 Nonprofits
-More for enterprises
-Claude Partner Network
-Startup program
 Browse marketplace
 Customers
 Contact sales
@@ -120,7 +116,7 @@ Search the web, create files, and run code
 Memory across conversations
 Connect your apps and tools
 Create Artifacts
-Claude Design, Slides, Docs
+Claude Design, Slides, Docs, Sheets and Whiteboards
 Pro
 For everyday work
 $17
@@ -137,7 +133,7 @@ More usage than Free
 Fable, paid with usage credits
 New
 Hand off and schedule tasks
-Claude Data, plus Sheets and Whiteboards (beta)
+Claude Data
 Claude Code
 Claude Duet
 §
@@ -235,15 +231,14 @@ Yes
 Yes
 Yes
 Yes
-Claude Motion (beta)
+Claude Motion
 More information
 No
 No
 No
 No
-New
-Claude Sheets (beta)
-No
+Claude Sheets
+Yes
 Yes
 Yes
 Yes
@@ -252,9 +247,8 @@ Yes
 Yes
 Yes
 Yes
-New
-Claude Whiteboards (beta)
-No
+Claude Whiteboards
+Yes
 Yes
 Yes
 Yes
@@ -578,8 +572,7 @@ $125
 if billed monthly.
 Claude Code and Claude Duet
 §
-Claude Design, Slides, and Docs
-Claude Data, plus Motion, Sheets, and Whiteboards (beta)
+Claude Design, Slides, Docs, Sheets, Whiteboards, Motion, and Data
 Claude Science
 Microsoft 365, Claude Tag, and more
 Enterprise search across your organization
@@ -665,13 +658,12 @@ More information
 Yes
 Yes
 Yes
-Claude Motion (beta)
+Claude Motion
 More information
 Yes
 Yes
 Yes
-New
-Claude Sheets (beta)
+Claude Sheets
 More information
 Yes
 Yes
@@ -681,8 +673,7 @@ More information
 Yes
 Yes
 Yes
-New
-Claude Whiteboards (beta)
+Claude Whiteboards
 More information
 Yes
 Yes
@@ -1366,7 +1357,6 @@ Pricing
 Log in
 Capabilities
 Artifacts
-Connectors
 Plugins
 Skills
 Extensions
@@ -1467,7 +1457,6 @@ Pricing
 Log in
 Capabilities
 Artifacts
-Connectors
 Plugins
 Skills
 Extensions

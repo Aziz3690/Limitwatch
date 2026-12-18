@@ -291,6 +291,7 @@ Content Hub
 Bot guides
 Customer stories
 Customers
+Students
 Safety
 Company
 About

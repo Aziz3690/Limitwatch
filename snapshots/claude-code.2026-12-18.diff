@@ -1,0 +1,64 @@
+--- previous
++++ current
+@@ -16 +15,0 @@
+-Connectors
+@@ -73,3 +71,0 @@
+-More for enterprises
+-Claude Partner Network
+-Startup program
+@@ -123 +119 @@
+-Claude Design, Slides, Docs
++Claude Design, Slides, Docs, Sheets and Whiteboards
+@@ -140 +136 @@
+-Claude Data, plus Sheets and Whiteboards (beta)
++Claude Data
+@@ -238,9 +234,8 @@
+-Claude Motion (beta)
+-More information
+-No
+-No
+-No
+-No
+-New
+-Claude Sheets (beta)
+-No
++Claude Motion
++More information
++No
++No
++No
++No
++Claude Sheets
++Yes
+@@ -255,3 +250,2 @@
+-New
+-Claude Whiteboards (beta)
+-No
++Claude Whiteboards
++Yes
+@@ -581,2 +575 @@
+-Claude Design, Slides, and Docs
+-Claude Data, plus Motion, Sheets, and Whiteboards (beta)
++Claude Design, Slides, Docs, Sheets, Whiteboards, Motion, and Data
+@@ -668,7 +661,6 @@
+-Claude Motion (beta)
+-More information
+-Yes
+-Yes
+-Yes
+-New
+-Claude Sheets (beta)
++Claude Motion
++More information
++Yes
++Yes
++Yes
++Claude Sheets
+@@ -684,2 +676 @@
+-New
+-Claude Whiteboards (beta)
++Claude Whiteboards
+@@ -1369 +1359,0 @@
+-Connectors
+@@ -1470 +1459,0 @@
+-Connectors

@@ -184,6 +184,7 @@ Configuring Agents
 Sessions
 Run and continue sessions
 Events and items
+Outcomes
 Memory and history
 Manage sessions
 Scheduled automations
@@ -382,6 +383,7 @@ Add UI to your MCP server (optional)
 Add events to your MCP server (optional)
 Extensions
 Authenticate users
+Managed authorization
 Build skills
 Package your plugin
 Examples
@@ -626,6 +628,8 @@ Security Review
 Improving the threat model
 Notifications
 FAQ
+Daybreak Red Team
+Quickstart
 Codex Security plugin
 Quickstart
 Run a security scan
