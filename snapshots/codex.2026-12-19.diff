@@ -1,0 +1,1010 @@
+--- previous
++++ current
+@@ -183,0 +184,4 @@
++Prebuilt agents
++Code review agent
++CI diagnosis agent
++Security review agent
+@@ -1402 +1406,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1404 +1417,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1405,0 +1428,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1406,0 +1439,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1407,0 +1450,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1410,0 +1463,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1412,3 +1474,10 @@
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1416 +1485,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1418,0 +1497,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1419,0 +1508,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1420,0 +1519,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1421,0 +1530,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1423,2 +1541,10 @@
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1425,0 +1552,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1427 +1563,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1429 +1574,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1430,0 +1585,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1433,5 +1597,10 @@
+-—
+-Limited*
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Limited*
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Not available
++API Key ·
++Not available
+@@ -1439,0 +1609,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1440,0 +1620,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1441,0 +1631,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1442,0 +1642,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1443,0 +1653,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1444,0 +1664,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1445,0 +1675,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1447 +1686,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Not available
++API Key ·
++Available
+@@ -1449,0 +1698,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1451,4 +1709,9 @@
+-Limited*
+-Limited*
+-Limited*
+-Limited*
++ChatGPT Plus ·
++Limited*
++ChatGPT Pro ·
++Limited*
++ChatGPT Business ·
++Limited*
++Enterprise / Education ·
++Limited*
++API Key ·
+@@ -1457,4 +1720,9 @@
+-Limited*
+-Limited*
+-Limited*
+-Limited*
++ChatGPT Plus ·
++Limited*
++ChatGPT Pro ·
++Limited*
++ChatGPT Business ·
++Limited*
++Enterprise / Education ·
++Limited*
++API Key ·
+@@ -1463,4 +1731,9 @@
+-Limited*
+-Limited*
+-Limited*
+-Limited*
++ChatGPT Plus ·
++Limited*
++ChatGPT Pro ·
++Limited*
++ChatGPT Business ·
++Limited*
++Enterprise / Education ·
++Limited*
++API Key ·
+@@ -1469,4 +1742,9 @@
+-Limited*
+-Limited*
+-Limited*
+-Limited*
++ChatGPT Plus ·
++Limited*
++ChatGPT Pro ·
++Limited*
++ChatGPT Business ·
++Limited*
++Enterprise / Education ·
++Limited*
++API Key ·
+@@ -1474,0 +1753,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1476 +1764,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1478 +1775,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1481,0 +1788,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1482,0 +1799,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1483,0 +1810,9 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
+@@ -1486 +1821,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1488 +1832,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1489,0 +1843,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1490,0 +1854,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1492,4 +1865,9 @@
+-Limited*
+-Limited*
+-Limited*
+-Limited*
++ChatGPT Plus ·
++Limited*
++ChatGPT Pro ·
++Limited*
++ChatGPT Business ·
++Limited*
++Enterprise / Education ·
++Limited*
++API Key ·
+@@ -1498,2 +1876,10 @@
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1502 +1888,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1504 +1899,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1506 +1910,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1508 +1921,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1510 +1932,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1512 +1943,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1514 +1954,10 @@
+-—
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1517,3 +1966,10 @@
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1521,0 +1978,10 @@
++ChatGPT Plus ·
++Available
++ChatGPT Pro ·
++Available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1523,3 +1989,10 @@
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1527,4 +2000,10 @@
+-—
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1532,4 +2011,10 @@
+-—
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1537,4 +2022,10 @@
+-—
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1542,2 +2033,10 @@
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Available
++Enterprise / Education ·
++Available
++API Key ·
++Available
+@@ -1545,4 +2044,10 @@
+-—
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1550,4 +2055,10 @@
+-—
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1555,4 +2066,10 @@
+-—
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1560,4 +2077,10 @@
+-—
+-—
+-—
+-—
++ChatGPT Plus ·
++Not available
++ChatGPT Pro ·
++Not available
++ChatGPT Business ·
++Not available
++Enterprise / Education ·
++Available
++API Key ·
++Not available
+@@ -1570,0 +2094,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1571,0 +2098,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1572,0 +2102,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1573,0 +2106,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1574,0 +2110,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1575,0 +2114,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1577 +2118,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1578,0 +2122,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1580,0 +2127,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1581,0 +2131,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1582,0 +2135,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1583,0 +2139,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1585 +2143,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1586,0 +2147,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1587,0 +2151,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1588,0 +2155,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1589,0 +2159,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1592 +2164,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1593,0 +2168,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1594,0 +2172,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1595,0 +2176,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1596,0 +2180,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1597,0 +2184,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1598,0 +2188,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1599,0 +2192,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1600,0 +2196,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1602,0 +2201,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1603,0 +2205,2 @@
++ChatGPT Plus
++·
+@@ -1605,0 +2209,2 @@
++ChatGPT Plus
++·
+@@ -1607,0 +2213,2 @@
++ChatGPT Plus
++·
+@@ -1609,0 +2217,2 @@
++ChatGPT Plus
++·
+@@ -1611,0 +2221,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1612,0 +2225,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1613,0 +2229,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1615,0 +2234,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1616,0 +2238,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1617,0 +2242,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1618,0 +2246,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1619,0 +2250,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1620,0 +2254,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1621,0 +2258,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1622,0 +2262,2 @@
++ChatGPT Plus
++·
+@@ -1625 +2266,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1627,0 +2271,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1628,0 +2275,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1629,0 +2279,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1630,0 +2283,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1631,0 +2287,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1632,0 +2291,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1633,0 +2295,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1636 +2300,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1638,0 +2305,3 @@
++ChatGPT Plus
++·
++Available
+@@ -1640 +2309,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1642 +2313,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1644 +2317,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1646 +2321,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1648 +2325,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1650 +2329,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1652 +2333,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1654 +2337,3 @@
+-—
++ChatGPT Plus
++·
++Not available
+@@ -1656 +2341,3 @@
+-—
++ChatGPT Plus
++·
++Not available
