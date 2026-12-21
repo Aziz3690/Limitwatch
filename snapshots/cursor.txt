@@ -240,8 +240,7 @@ API pricing
 Docs
 Grok
 Chat, search, reason, and create — in one place. Free to try on the web, iOS and Android.
-Grok
-is on
+Grok is on
 Web
 ,
 iOS
@@ -297,9 +296,7 @@ Company
 About
 Colossus
 Contact
-©
-2026
-SpaceX Super Intelligence LLC
+© 2026 SpaceX Super Intelligence LLC
 Terms and Policies
 Privacy
 Cookies
