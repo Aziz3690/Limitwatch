@@ -302,6 +302,12 @@ Accuracy optimization
 Evaluation
 Evaluation best practices
 Promptfoo
+Get started
+OpenAI-hosted setup
+Targets
+Evals
+Red team scans
+Findings and reports
 Cost and throughput
 Cost optimization
 Prompt caching
@@ -789,11 +795,11 @@ Docs
 Showcase
 All posts
 Recent
+Web-based agent collaboration with dots
 Building a photorealistic browser game with GPT-6.3 Astra
 Evaluating and tuning GPT-Live conversations with Audio Understanding
 Production monitoring with Codex
 Building security review into your SDLC with Codex Security
-How I stay in the flow with Ultrafast
 Topics
 General
 API

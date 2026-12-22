@@ -268,16 +268,23 @@ Models
 Fusion
 SWE
 Evals
+Industries
+Financial Services
+Technology
+Healthcare
+Retail
+Aerospace and Defense
+Manufacturing
+Telecommunications
+Energy and Materials
+Travel and Hospitality
+Media and Entertainment
+Gaming
+Public Sector
 Use cases
 Code review
 Codebase understanding
 Cybersecurity
-Enterprise
-Enterprise
-Healthcare
-Financial services
-Gaming
-Public sector
 Programs
 AI Productivity Guarantee
 Devin for Startups

@@ -1,0 +1,105 @@
+--- previous
++++ current
+@@ -71,0 +72,3 @@
++More for enterprises
++Claude Partner Network
++Startup program
+@@ -254,0 +258,5 @@
++Claude 3D Builds (beta)
++No
++Yes
++Yes
++Yes
+@@ -984,2 +992,2 @@
+-Opus 5.5
+-Daily driver for agentic coding and enterprise work
++Opus 5.6
++Daily driver for complex coding and enterprise work
+@@ -999,2 +1007,2 @@
+-Sonnet 5.5
+-High-performance model for coding and agents
++Sonnet 5.6
++High-performance model for everyday coding and knowledge work
+@@ -1086,9 +1094,26 @@
+-Fable 5.1
+-Prompt caching
+-Read
+-$0.25
+-/ MTok
+-Write
+-$12.50
+-/ MTok
+-Input
++Opus 5.5
++Prompt caching
++Read
++$0.20
++/ MTok
++Write
++$5
++/ MTok
++Input
++$4
++/ MTok
++Output
++$20
++/ MTok
++Sonnet 5.5
++Prompt caching
++Read
++$0.10
++/ MTok
++Write
++$2.50
++/ MTok
++Input
++$2
++/ MTok
++Output
+@@ -1096,17 +1120,0 @@
+-/ MTok
+-Output
+-$50
+-/ MTok
+-Haiku 4.5
+-Prompt caching
+-Read
+-$0.10
+-/ MTok
+-Write
+-$1.25
+-/ MTok
+-Input
+-$1
+-/ MTok
+-Output
+-$5
+@@ -1116,0 +1125,28 @@
++Fable 5.1
++Prompt caching
++Read
++$0.25
++/ MTok
++Write
++$12.50
++/ MTok
++Input
++$10
++/ MTok
++Output
++$50
++/ MTok
++Haiku 4.5
++Prompt caching
++Read
++$0.10
++/ MTok
++Write
++$1.25
++/ MTok
++Input
++$1
++/ MTok
++Output
++$5
++/ MTok

@@ -69,6 +69,9 @@ K-12 teachers
 Life sciences
 Manufacturing
 Nonprofits
+More for enterprises
+Claude Partner Network
+Startup program
 Browse marketplace
 Customers
 Contact sales
@@ -249,6 +252,11 @@ Yes
 Yes
 Claude Whiteboards
 Yes
+Yes
+Yes
+Yes
+Claude 3D Builds (beta)
+No
 Yes
 Yes
 Yes
@@ -981,8 +989,8 @@ $8
 Output
 $40
 / MTok
-Opus 5.5
-Daily driver for agentic coding and enterprise work
+Opus 5.6
+Daily driver for complex coding and enterprise work
 Prompt caching
 Read
 $0.20
@@ -996,8 +1004,8 @@ $4
 Output
 $20
 / MTok
-Sonnet 5.5
-High-performance model for coding and agents
+Sonnet 5.6
+High-performance model for everyday coding and knowledge work
 Prompt caching
 Read
 $0.10
@@ -1083,6 +1091,37 @@ Learn more
 (opens in new tab)
 Explore detailed pricing
 (opens in new tab)
+Opus 5.5
+Prompt caching
+Read
+$0.20
+/ MTok
+Write
+$5
+/ MTok
+Input
+$4
+/ MTok
+Output
+$20
+/ MTok
+Sonnet 5.5
+Prompt caching
+Read
+$0.10
+/ MTok
+Write
+$2.50
+/ MTok
+Input
+$2
+/ MTok
+Output
+$10
+/ MTok
+Save 50% with batch processing.
+Learn more
+Batch processing
 Fable 5.1
 Prompt caching
 Read
@@ -1111,9 +1150,6 @@ $1
 Output
 $5
 / MTok
-Save 50% with batch processing.
-Learn more
-Batch processing
 Sonnet 5
 Prompt caching
 Read
