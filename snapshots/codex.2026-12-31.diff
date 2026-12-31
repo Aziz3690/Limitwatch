@@ -1,0 +1,10 @@
+--- previous
++++ current
+@@ -4 +4,2 @@
+-. Markdown versions of documentation pages are available by appending
++. Markdown versions of
++documentation pages are available by appending
+@@ -6 +7,2 @@
+-to the page URL.
++to the page
++URL.

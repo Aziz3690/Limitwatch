@@ -1,9 +1,11 @@
 Pricing | ChatGPT Learn
 For the complete documentation index, see
 llms.txt
-. Markdown versions of documentation pages are available by appending
+. Markdown versions of
+documentation pages are available by appending
 .md
-to the page URL.
+to the page
+URL.
 ChatGPT
 API Dashboard
 Try ChatGPT
