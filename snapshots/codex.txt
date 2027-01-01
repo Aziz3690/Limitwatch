@@ -331,6 +331,7 @@ Content provenance
 Your data
 Data residency
 Private Safety Processing
+OpenAI Researcher API
 Permissions
 Infrastructure and access
 Terraform provider
